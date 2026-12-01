@@ -26,8 +26,8 @@ The project focuses on understanding product pricing, discounts, customer rating
 The project uses three datasets:
 
 1. Flipkart Products - Product details, categories, brands, prices, discounts, ratings, reviews, and stock status.
-2. 2-Category Catalog -Product category information, pricing, ratings, reviews, and product URLs.
-3. 3-Seller Performance - Seller names, ratings, reviews, and stock availability.
+2. Category Catalog -Product category information, pricing, ratings, reviews, and product URLs.
+3. Seller Performance - Seller names, ratings, reviews, and stock availability.
 
 # Project Workflow
 
